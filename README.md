@@ -1,1 +1,1 @@
-# ems-algasesor-temperature-monitoring
+# ems-algasensors-temperature-monitoring
